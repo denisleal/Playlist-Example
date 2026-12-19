@@ -1,0 +1,5 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="apple-bipbop-1" group-title="Test",Apple test stream 1
+https://devstreaming-cdn.apple.com/videos/streaming/examples/bipbop_16x9/bipbop_16x9_variant.m3u8
+#EXTINF:-1 tvg-id="apple-bipbop-2" group-title="Test",Apple test stream 2
+https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_ts/master.m3u8
